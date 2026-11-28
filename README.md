@@ -2,7 +2,7 @@
 
 Personal portfolio of **Christoffert Moussounda**, full-stack developer in Brazzaville, painted like a Congolese shop sign: flat colours, thick outlines, hand-lettered slab type.
 
-**Live:** https://chrismoussounda.vercel.app ([FR](https://chrismoussounda.vercel.app/fr) · [EN](https://chrismoussounda.vercel.app/en))
+**Live:** https://chrismoussounda.com ([FR](https://chrismoussounda.com/fr) · [EN](https://chrismoussounda.com/en))
 
 ## What's on the page
 

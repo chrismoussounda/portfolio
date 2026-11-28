@@ -7,7 +7,7 @@ export const hasLocale = (value: string): value is Locale =>
 
 export const site = {
   name: "Christoffert Moussounda",
-  url: "https://chrismoussounda.vercel.app",
+  url: "https://chrismoussounda.com",
   short: "C. Moussounda",
   email: "christmoussounda@gmail.com",
   github: "https://github.com/chrismoussounda",
