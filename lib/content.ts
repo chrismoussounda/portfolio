@@ -215,8 +215,9 @@ export const lab: {
       en: "Double-entry payment ledger and signed-webhook gateway.",
     },
     stack: "Django · HTMX · PostgreSQL",
+    live: "https://tallypay.chrismoussounda.com",
     code: "https://github.com/chrismoussounda/tallypay",
-    status: { fr: "En cours", en: "In progress" },
+    status: { fr: "En ligne", en: "Live" },
   },
   {
     id: "mbongo",
