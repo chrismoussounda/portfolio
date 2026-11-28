@@ -228,8 +228,9 @@ export const lab: {
       en: "A fake MTN MoMo / Airtel Money operator that fails on purpose, to test your integrations.",
     },
     stack: "Go · SQLite · Docker",
+    live: "https://mbongo.chrismoussounda.com",
     code: "https://github.com/chrismoussounda/mbongo",
-    status: { fr: "En cours", en: "In progress" },
+    status: { fr: "En ligne", en: "Live" },
   },
 ];
 
