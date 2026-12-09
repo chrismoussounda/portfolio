@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 // Favicon: a slab "M" on sign blue, like the shop sign.
-export const size = { width: 64, height: 64 };
+export const size = { width: 192, height: 192 };
 export const contentType = "image/png";
 
 export default async function Icon() {
@@ -20,11 +20,11 @@ export default async function Icon() {
           background: "#2fa4e7",
           color: "#fff7e6",
           fontFamily: "Slab",
-          textShadow: "3px 3px 0 #141414",
-          fontSize: 46,
+          textShadow: "9px 9px 0 #141414",
+          fontSize: 138,
           lineHeight: 1,
           paddingBottom: 0,
-          border: "3px solid #141414",
+          border: "9px solid #141414",
         }}
       >
         M
