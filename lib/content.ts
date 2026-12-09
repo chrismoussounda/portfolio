@@ -240,7 +240,7 @@ export const dict = {
     meta: {
       title: "Christoffert Moussounda · Développeur Full-Stack",
       description:
-        "Développeur full-stack à Brazzaville. Plateformes web, mobiles et IA pour l'État et les entreprises. Je travaille en français comme en anglais.",
+        "Développeur full-stack à Brazzaville. Je conçois des plateformes web, mobiles et IA pour l'État et les entreprises. Découvrez mes projets en ligne.",
       keywords: ["développeur full-stack", "Brazzaville", "Congo", "freelance", "React", "Next.js", "Node.js", "Django", "NestJS", "applications web", "applications mobiles", "IA"],
       ogAlt: "Christoffert Moussounda, développeur full-stack à Brazzaville",
     },
@@ -295,7 +295,7 @@ export const dict = {
     meta: {
       title: "Christoffert Moussounda · Full-Stack Developer",
       description:
-        "Full-stack developer in Brazzaville. Web, mobile and AI platforms for government and business. I work in French and English.",
+        "Full-stack developer in Brazzaville. I build web, mobile and AI platforms for government and business. See my projects live.",
       keywords: ["full-stack developer", "Brazzaville", "Congo", "freelance", "remote", "React", "Next.js", "Node.js", "Django", "NestJS", "web apps", "mobile apps", "AI"],
       ogAlt: "Christoffert Moussounda, full-stack developer in Brazzaville",
     },
